@@ -20,7 +20,7 @@ repositories {
     mavenCentral()
 }
 
-val postgresqlDriverVersion = "42.7.14"
+val postgresqlDriverVersion = "42.7.15"
 
 dependencies {
     implementation(gradleApi())
